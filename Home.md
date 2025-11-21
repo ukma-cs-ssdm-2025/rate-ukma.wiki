@@ -9,4 +9,4 @@
 - [31.10.25 Meeting notes](https://github.com/ukma-cs-ssdm-2025/rate-ukma/wiki/31.10.25-Meeting-notes)
 - [07.11.25 Meeting notes](https://github.com/ukma-cs-ssdm-2025/rate-ukma/wiki/07.11.25-Meeting-notes)
 - [14.11.25 Meeting notes](https://github.com/ukma-cs-ssdm-2025/rate-ukma/wiki/14.11.25-Metting-notes)
-- [21.11.25 Meeting notes](https://github.com/ukma-cs-ssdm-2025/rate-ukma/wiki/21.12.25-Meeting-notes)
+- [21.11.25 Meeting notes](https://github.com/ukma-cs-ssdm-2025/rate-ukma/wiki/21.11.25-Meeting-notes)
